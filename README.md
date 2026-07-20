@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **Playwright, and integrating LLMs into efficient coding workflows.**
 
-- 👨‍💻 All of my projects are available at [https://sites.google.com/view/carlw-portfolio/home](https://sites.google.com/view/carlw-portfolio/home)
+- 👨‍💻 All of my projects are available at [https://cwong8751.github.io/](https://cwong8751.github.io/)
 
 - 💬 Ask me about **React, Android, and motorcycles!**
 
